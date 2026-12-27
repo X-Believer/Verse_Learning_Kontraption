@@ -1,0 +1,34 @@
+# Lore owns its repository metadata.
+.lore/
+
+# Unreal generated output and caches.
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.vscode/
+.idea/
+
+# Local build and editor state.
+*.sln
+*.suo
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.opendb
+*.sdf
+*.code-workspace
+*.log
+*.tmp
+*.bak
+*.dmp
+Desktop.ini
+Thumbs.db
+.DS_Store
+
+# Local credentials and environment overrides.
+.env
+.env.*
+!.env.example

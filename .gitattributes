@@ -1,0 +1,9 @@
+# Normalize text while preserving binary Unreal packages.
+* text=auto
+*.verse text eol=lf
+*.json text eol=lf
+*.uplugin text eol=lf
+*.uefnproject text eol=lf
+*.toml text eol=lf
+*.uasset filter=lfs diff=lfs merge=lfs -text
+*.umap filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,66 @@
+{
+	"fileVersion": 15,
+	"title": "Kontraption",
+	"description": "",
+	"keyArt": "Resources/Icon128.png",
+	"docsUrl": "",
+	"apiAccess": "Private",
+	"bindings":
+	{
+		"projectId": "9a9df8d9-9309-429d-b276-454bf49a814b",
+		"modules":
+		{
+			"478ee0b6-1c0c-4194-a548-e2d5f5561a47": "478ee0b6-1c0c-4194-a548-e2d5f5561a47"
+		},
+		"bSuppressAutomaticVersePathAssignment": false,
+		"projectVersePath": ""
+	},
+	"compatibilityVersion": "44.10",
+	"requiredRedirectorStartingVersion": "44.10.61568780",
+	"editorPermissions": [],
+	"epicApp": "",
+	"sortPriority": 0,
+	"featureSet": "",
+	"characterTemplatePath": "",
+	"plugins": [
+		{
+			"name": "478ee0b6-1c0c-4194-a548-e2d5f5561a47",
+			"bIsRoot": true,
+			"bIsPublic": false
+		}
+	],
+	"dataSets":
+	{
+		"matchmaking":
+		{
+			"maxPlayers": 16,
+			"maxTeamCount": 1,
+			"maxTeamSize": 16,
+			"maxSocialPartySize": 16,
+			"allowJoinInProgress": true,
+			"allowSquadFillOption": false,
+			"islandQueuePrivacy": "Public",
+			"minPlayers": 1,
+			"overtimePlayerTarget": 1,
+			"queueMainDuration": 0,
+			"queueOvertimeDuration": 0,
+			"useSkillBasedMatchmaking": false,
+			"ratingType": "",
+			"splitscreenDisabled": false,
+			"version": 1
+		},
+		"experimental":
+		{
+			"bareSkeletalMeshComponent":
+			{
+				"bIsBareSkeletalMeshComponentEnabled": true
+			},
+			"sceneGraph":
+			{
+				"bIsSceneGraphSystemAllowed": true,
+				"bEnableOneFilePerEntity": false
+			},
+			"version": 1
+		}
+	}
+}
